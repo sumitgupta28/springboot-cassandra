@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: springboot-cassandra
+
+  cassandra :
+     schema-action: CREATE_IF_NOT_EXISTS
+     connection:
+       connect-timeout: 10s
+       init-query-timeout: 10s
+     request:
+        timeout: 10s
+     local-datacenter: datacenter1
+     keyspace-name: book_schema
+     username: admin
+     password: admin
+     port: 9042
+     contact-points: localhost
+
+
+
+
+
